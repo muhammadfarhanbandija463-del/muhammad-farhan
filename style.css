@@ -1,0 +1,63 @@
+/* Professional Grocery Theme */
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+}
+
+h1, h2, .navbar-brand {
+    font-family: 'Quicksand', sans-serif;
+}
+
+/* Smooth Scrolling */
+html { scroll-behavior: smooth; }
+
+/* Top Promo Bar */
+.promo-bar {
+    background: linear-gradient(to right, #198754, #146c43);
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+
+/* Hero Section */
+.hero-section {
+    height: 80vh;
+    background: linear-gradient(rgba(255,255,255,0.7), rgba(255,255,255,0.7)), 
+                url('https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1500&q=80');
+    background-size: cover;
+    background-position: center;
+}
+
+/* Product Cards */
+.product-box {
+    background: #fff;
+    border-radius: 15px;
+    transition: 0.3s ease;
+    text-align: center;
+}
+
+.product-box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1) !important;
+}
+
+.product-box img {
+    height: 150px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Buttons Styling */
+.btn-success {
+    background-color: #198754;
+    border: none;
+}
+
+.btn-success:hover {
+    background-color: #146c43;
+}
+
+/* Section Spacing */
+section {
+    padding: 90px 0;
+}
